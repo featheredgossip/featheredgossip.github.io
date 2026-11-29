@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 08:06:39 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 08:12:34 +0000</lastBuildDate>
+<item>
+ <title>Tawny Owl Identification: Field Marks, Calls, and Behaviour</title>
+ <link>https://featheredgossip.github.io/blog/tawny-owl-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/tawny-owl-identification.html</guid>
+ <pubDate>Sun, 29 Nov 2026 08:12:34 +0000</pubDate>
+ <description>Learn tawny owl identification with details on plumage, calls, behaviour, look-alikes, and habitat. Discover how to identify Strix aluco in the wild.</description>
+ <category>Tawny Owl</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/tawny-owl-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/tawny-owl-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>Blue Jay Identification: Field Marks, Calls, and Behavior</title>
  <link>https://featheredgossip.github.io/blog/blue-jay-identification.html</link>
