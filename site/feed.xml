@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 08:12:34 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 08:02:31 +0000</lastBuildDate>
+<item>
+ <title>Mallard Identification: Field Marks, Calls, and Look-Alikes</title>
+ <link>https://featheredgossip.github.io/blog/mallard-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/mallard-identification.html</guid>
+ <pubDate>Mon, 30 Nov 2026 08:02:31 +0000</pubDate>
+ <description>Learn reliable mallard identification tips, from drake and duck plumage to distinctive quacks, flight sounds, and key look-alike species.</description>
+ <category>Mallard</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/mallard-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/mallard-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>Tawny Owl Identification: Field Marks, Calls, and Behaviour</title>
  <link>https://featheredgossip.github.io/blog/tawny-owl-identification.html</link>
