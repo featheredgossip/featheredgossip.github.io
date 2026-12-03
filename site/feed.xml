@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 08:04:28 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 08:03:14 +0000</lastBuildDate>
+<item>
+ <title>Chaffinch Identification: Field Marks, Calls, and Behaviour</title>
+ <link>https://featheredgossip.github.io/blog/chaffinch-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/chaffinch-identification.html</guid>
+ <pubDate>Thu, 03 Dec 2026 08:03:14 +0000</pubDate>
+ <description>Master chaffinch identification with our guide to male and female plumage, calls, song, nest habits, and distinctive double white wing bars.</description>
+ <category>Chaffinch</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/chaffinch-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/chaffinch-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>American Robin Identification: Field Marks, Calls, and Behavior</title>
  <link>https://featheredgossip.github.io/blog/american-robin-identification.html</link>
