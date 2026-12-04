@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 08:03:14 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 08:04:05 +0000</lastBuildDate>
+<item>
+ <title>Eastern Bluebird Identification: Field Marks, Song, and Behavior</title>
+ <link>https://featheredgossip.github.io/blog/eastern-bluebird-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/eastern-bluebird-identification.html</guid>
+ <pubDate>Fri, 04 Dec 2026 08:04:05 +0000</pubDate>
+ <description>Learn how to spot an Eastern Bluebird with our practical identification guide covering plumage, voice, nest box behavior, and key field marks.</description>
+ <category>Eastern Bluebird</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/eastern-bluebird-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/eastern-bluebird-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>Chaffinch Identification: Field Marks, Calls, and Behaviour</title>
  <link>https://featheredgossip.github.io/blog/chaffinch-identification.html</link>
