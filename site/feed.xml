@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 08:11:13 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 08:02:29 +0000</lastBuildDate>
+<item>
+ <title>How to Identify a Peacock: Field Marks, Calls &amp; Plumage</title>
+ <link>https://featheredgossip.github.io/blog/peacock-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/peacock-identification.html</guid>
+ <pubDate>Sun, 06 Dec 2026 08:02:29 +0000</pubDate>
+ <description>Learn practical peacock identification tips. Discover how to tell males, females, and peafowl species apart by plumage, crests, and piercing calls.</description>
+ <category>Peacock</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/peacock-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/peacock-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>Common Blackbird Identification: Field Marks, Song &amp; Behaviour</title>
  <link>https://featheredgossip.github.io/blog/common-blackbird-identification.html</link>
