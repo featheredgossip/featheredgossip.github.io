@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 08:02:06 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 08:02:07 +0000</lastBuildDate>
+<item>
+ <title>Atlantic Puffin Identification: Field Marks and Behaviour</title>
+ <link>https://featheredgossip.github.io/blog/atlantic-puffin-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/atlantic-puffin-identification.html</guid>
+ <pubDate>Tue, 08 Dec 2026 08:02:07 +0000</pubDate>
+ <description>Master atlantic puffin identification with this practical guide to size, plumage, calls, distinct behaviour, and look-alike seabirds in the North Atlantic.</description>
+ <category>Atlantic Puffin</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/atlantic-puffin-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/atlantic-puffin-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>American Goldfinch Identification: Field Marks, Calls &amp; Behavior</title>
  <link>https://featheredgossip.github.io/blog/american-goldfinch-identification.html</link>
