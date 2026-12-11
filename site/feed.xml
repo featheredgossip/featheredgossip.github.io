@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 08:01:50 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:05:11 +0000</lastBuildDate>
+<item>
+ <title>Barn Owl Identification: Field Marks, Calls &amp; Look-Alikes</title>
+ <link>https://featheredgossip.github.io/blog/barn-owl-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/barn-owl-identification.html</guid>
+ <pubDate>Fri, 11 Dec 2026 08:05:11 +0000</pubDate>
+ <description>Learn accurate Barn Owl identification with field marks, distinctive screeching calls, flight patterns, male vs female plumage, and look-alike comparisons.</description>
+ <category>Barn Owl</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/barn-owl-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/barn-owl-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>Great Horned Owl Identification: Field Marks &amp; Behavior</title>
  <link>https://featheredgossip.github.io/blog/great-horned-owl-identification.html</link>
