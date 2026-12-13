@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 08:03:56 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 08:06:34 +0000</lastBuildDate>
+<item>
+ <title>House Sparrow Identification: Field Marks, Calls and Look-Alikes</title>
+ <link>https://featheredgossip.github.io/blog/house-sparrow-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/house-sparrow-identification.html</guid>
+ <pubDate>Sun, 13 Dec 2026 08:06:34 +0000</pubDate>
+ <description>Learn accurate House Sparrow identification. Spot key field marks for males, females, and juveniles, decode their calls, and separate them from look-alikes.</description>
+ <category>House Sparrow</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/house-sparrow-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/house-sparrow-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>Dunnock Identification: Field Marks, Calls and Look-Alikes</title>
  <link>https://featheredgossip.github.io/blog/dunnock-identification.html</link>
