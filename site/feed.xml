@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 08:04:45 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 08:02:28 +0000</lastBuildDate>
+<item>
+ <title>Evening Grosbeak Identification: Field Marks, Call &amp; Look-Alikes</title>
+ <link>https://featheredgossip.github.io/blog/evening-grosbeak-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/evening-grosbeak-identification.html</guid>
+ <pubDate>Tue, 15 Dec 2026 08:02:28 +0000</pubDate>
+ <description>Master Evening Grosbeak identification with our practical guide to plumage, call notes, feeder behaviour, and look-alikes. Spot this bold finch with ease.</description>
+ <category>Evening Grosbeak</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/evening-grosbeak-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/evening-grosbeak-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>Common Kestrel Identification: Field Marks and Look-Alikes</title>
  <link>https://featheredgossip.github.io/blog/common-kestrel-identification.html</link>
