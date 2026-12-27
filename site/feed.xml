@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 08:03:08 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 08:09:01 +0000</lastBuildDate>
+<item>
+ <title>Barred Owl Identification: Field Marks, Calls &amp; Behavior</title>
+ <link>https://featheredgossip.github.io/blog/barred-owl-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/barred-owl-identification.html</guid>
+ <pubDate>Sun, 27 Dec 2026 08:09:01 +0000</pubDate>
+ <description>Identify the Barred Owl by its dark brown eyes, streaked belly, and signature hoot. Learn key field marks, vocalizations, and look-alikes.</description>
+ <category>Barred Owl</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/barred-owl-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/barred-owl-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>How to Identify a Red Kite: Field Marks, Call and Lore</title>
  <link>https://featheredgossip.github.io/blog/red-kite-identification-guide.html</link>
@@ -296,16 +306,6 @@
  <category>Blue Jay</category>
  <enclosure url="https://featheredgossip.github.io/blog/images/blue-jay-identification.jpg" type="image/jpeg" length="0"/>
  <media:content url="https://featheredgossip.github.io/blog/images/blue-jay-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
-</item>
-<item>
- <title>Long-tailed Tit Identification: Field Marks and Calls</title>
- <link>https://featheredgossip.github.io/blog/long-tailed-tit-identification.html</link>
- <guid isPermaLink="true">https://featheredgossip.github.io/blog/long-tailed-tit-identification.html</guid>
- <pubDate>Fri, 27 Nov 2026 08:02:09 +0000</pubDate>
- <description>Learn how to spot and identify the Long-tailed Tit with our practical guide covering plumage, distinct calls, flocking behaviour, and look-alikes.</description>
- <category>Long-tailed Tit</category>
- <enclosure url="https://featheredgossip.github.io/blog/images/long-tailed-tit-identification.jpg" type="image/jpeg" length="0"/>
- <media:content url="https://featheredgossip.github.io/blog/images/long-tailed-tit-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
 </item>
 </channel>
 </rss>
