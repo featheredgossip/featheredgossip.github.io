@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 08:09:01 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 08:03:35 +0000</lastBuildDate>
+<item>
+ <title>Budgerigar Identification: Field Marks, Call and Behaviour</title>
+ <link>https://featheredgossip.github.io/blog/budgerigar-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/budgerigar-identification.html</guid>
+ <pubDate>Mon, 28 Dec 2026 08:03:35 +0000</pubDate>
+ <description>Learn how to identify the wild Budgerigar by size, male and female plumage, calls, and key behaviour. Spot the differences between budgies and look-alikes.</description>
+ <category>Budgerigar</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/budgerigar-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/budgerigar-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>Barred Owl Identification: Field Marks, Calls &amp; Behavior</title>
  <link>https://featheredgossip.github.io/blog/barred-owl-identification.html</link>
@@ -296,16 +306,6 @@
  <category>Tawny Owl</category>
  <enclosure url="https://featheredgossip.github.io/blog/images/tawny-owl-identification.jpg" type="image/jpeg" length="0"/>
  <media:content url="https://featheredgossip.github.io/blog/images/tawny-owl-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
-</item>
-<item>
- <title>Blue Jay Identification: Field Marks, Calls, and Behavior</title>
- <link>https://featheredgossip.github.io/blog/blue-jay-identification.html</link>
- <guid isPermaLink="true">https://featheredgossip.github.io/blog/blue-jay-identification.html</guid>
- <pubDate>Sat, 28 Nov 2026 08:06:39 +0000</pubDate>
- <description>Master Blue Jay identification with clear field marks, vocalizations, and behavior tips. Learn how to spot this striking North American corvid.</description>
- <category>Blue Jay</category>
- <enclosure url="https://featheredgossip.github.io/blog/images/blue-jay-identification.jpg" type="image/jpeg" length="0"/>
- <media:content url="https://featheredgossip.github.io/blog/images/blue-jay-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
 </item>
 </channel>
 </rss>
