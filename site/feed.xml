@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 08:03:48 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 08:04:37 +0000</lastBuildDate>
+<item>
+ <title>Osprey Identification: Field Marks, Call and Behaviour</title>
+ <link>https://featheredgossip.github.io/blog/osprey-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/osprey-identification.html</guid>
+ <pubDate>Wed, 30 Dec 2026 08:04:37 +0000</pubDate>
+ <description>Learn osprey identification with our clear guide on field marks, calls, flight style, and unique fish-hunting behaviours.</description>
+ <category>Osprey</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/osprey-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/osprey-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>Great Blue Heron Identification: Field Marks and Look-Alikes</title>
  <link>https://featheredgossip.github.io/blog/great-blue-heron-identification.html</link>
@@ -296,16 +306,6 @@
  <category>Wren</category>
  <enclosure url="https://featheredgossip.github.io/blog/images/wren-identification.jpg" type="image/jpeg" length="0"/>
  <media:content url="https://featheredgossip.github.io/blog/images/wren-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
-</item>
-<item>
- <title>Mallard Identification: Field Marks, Calls, and Look-Alikes</title>
- <link>https://featheredgossip.github.io/blog/mallard-identification.html</link>
- <guid isPermaLink="true">https://featheredgossip.github.io/blog/mallard-identification.html</guid>
- <pubDate>Mon, 30 Nov 2026 08:02:31 +0000</pubDate>
- <description>Learn reliable mallard identification tips, from drake and duck plumage to distinctive quacks, flight sounds, and key look-alike species.</description>
- <category>Mallard</category>
- <enclosure url="https://featheredgossip.github.io/blog/images/mallard-identification.jpg" type="image/jpeg" length="0"/>
- <media:content url="https://featheredgossip.github.io/blog/images/mallard-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
 </item>
 </channel>
 </rss>
