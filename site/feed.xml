@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 08:04:36 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:02:11 +0000</lastBuildDate>
+<item>
+ <title>Burrowing Owl Identification: Field Marks, Call &amp; Behavior</title>
+ <link>https://featheredgossip.github.io/blog/burrowing-owl-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/burrowing-owl-identification.html</guid>
+ <pubDate>Fri, 01 Jan 2027 08:02:11 +0000</pubDate>
+ <description>Learn Burrowing Owl identification with key field marks, male vs female traits, calls, and hunting behavior in our detailed birding guide.</description>
+ <category>Burrowing Owl</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/burrowing-owl-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/burrowing-owl-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>Gentoo Penguin Identification: Field Marks, Call &amp; Look-Alikes</title>
  <link>https://featheredgossip.github.io/blog/gentoo-penguin-identification.html</link>
@@ -296,16 +306,6 @@
  <category>Chaffinch</category>
  <enclosure url="https://featheredgossip.github.io/blog/images/chaffinch-identification.jpg" type="image/jpeg" length="0"/>
  <media:content url="https://featheredgossip.github.io/blog/images/chaffinch-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
-</item>
-<item>
- <title>American Robin Identification: Field Marks, Calls, and Behavior</title>
- <link>https://featheredgossip.github.io/blog/american-robin-identification.html</link>
- <guid isPermaLink="true">https://featheredgossip.github.io/blog/american-robin-identification.html</guid>
- <pubDate>Wed, 02 Dec 2026 08:04:28 +0000</pubDate>
- <description>Learn how to spot an American Robin with key field marks, song descriptions, male vs female plumage tips, and look-alike comparisons.</description>
- <category>American Robin</category>
- <enclosure url="https://featheredgossip.github.io/blog/images/american-robin-identification.jpg" type="image/jpeg" length="0"/>
- <media:content url="https://featheredgossip.github.io/blog/images/american-robin-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
 </item>
 </channel>
 </rss>
