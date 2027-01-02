@@ -6,7 +6,17 @@
 <atom:link href="https://featheredgossip.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Birds with opinions. Fact-checked bird articles and birding humor.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 08:02:11 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 08:03:31 +0000</lastBuildDate>
+<item>
+ <title>How to Identify a Crow: Behavior and Field Marks</title>
+ <link>https://featheredgossip.github.io/blog/crow-identification.html</link>
+ <guid isPermaLink="true">https://featheredgossip.github.io/blog/crow-identification.html</guid>
+ <pubDate>Sat, 02 Jan 2027 08:03:31 +0000</pubDate>
+ <description>Master crow identification by looking at species range and unique behaviors. Learn how American crows solve problems, use tools, and interact.</description>
+ <category>Crow</category>
+ <enclosure url="https://featheredgossip.github.io/blog/images/crow-identification.jpg" type="image/jpeg" length="0"/>
+ <media:content url="https://featheredgossip.github.io/blog/images/crow-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
+</item>
 <item>
  <title>Burrowing Owl Identification: Field Marks, Call &amp; Behavior</title>
  <link>https://featheredgossip.github.io/blog/burrowing-owl-identification.html</link>
@@ -296,16 +306,6 @@
  <category>Eastern Bluebird</category>
  <enclosure url="https://featheredgossip.github.io/blog/images/eastern-bluebird-identification.jpg" type="image/jpeg" length="0"/>
  <media:content url="https://featheredgossip.github.io/blog/images/eastern-bluebird-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
-</item>
-<item>
- <title>Chaffinch Identification: Field Marks, Calls, and Behaviour</title>
- <link>https://featheredgossip.github.io/blog/chaffinch-identification.html</link>
- <guid isPermaLink="true">https://featheredgossip.github.io/blog/chaffinch-identification.html</guid>
- <pubDate>Thu, 03 Dec 2026 08:03:14 +0000</pubDate>
- <description>Master chaffinch identification with our guide to male and female plumage, calls, song, nest habits, and distinctive double white wing bars.</description>
- <category>Chaffinch</category>
- <enclosure url="https://featheredgossip.github.io/blog/images/chaffinch-identification.jpg" type="image/jpeg" length="0"/>
- <media:content url="https://featheredgossip.github.io/blog/images/chaffinch-identification.jpg" medium="image" type="image/jpeg" width="1200" height="675"/>
 </item>
 </channel>
 </rss>
